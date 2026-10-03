@@ -2,9 +2,7 @@
 
 ###
 
-<p align="left">My name is Abdelbasset Bouziti and I'm a data engineering & AI student , from Morocco.</p>
 
-###
 
 <h2 align="left">About me</h2>
 
